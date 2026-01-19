@@ -1,52 +1,103 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <title>QADAM</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QADAM</title>
+<style>
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    background: linear-gradient(135deg, #040530, #2A2952, #4E4C76);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 95%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.logo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 8vw;
+    margin: 10px 0;
+    letter-spacing: 2px;
+}
+
+.subtitle {
+    font-size: 4.5vw;
+    opacity: 0.8;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: block;
+    width: 90%;
+    max-width: 350px;
+    margin: 12px auto;
+    padding: 16px 0;
+    background: rgba(255, 255, 255, 0.95);
+    color: #0a1f44;
+    text-decoration: none;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 4.5vw;
+}
+
+.button.big {
+    padding: 20px 0;
+    font-size: 5vw;
+}
+
+.divider {
+    height: 2px;
+    background: rgba(255,255,255,0.3);
+    margin: 25px 0;
+}
+
+/* Малые экраны */
+@media (max-width: 350px) {
+    h1 { font-size: 10vw; }
+    .subtitle { font-size: 5vw; }
+    .button { font-size: 5vw; padding: 14px 0; border-radius: 18px; }
+    .button.big { font-size: 6vw; padding: 18px 0; }
+    .logo { width: 100px; height: 100px; }
+}
+</style>
 </head>
 <body>
+<div class="container">
 
-  <div class="container">
-
-    <!-- ЛОГО -->
     <img src="logo.png" alt="QADAM logo" class="logo">
 
     <h1>QADAM</h1>
     <p class="subtitle">Свяжитесь с нами:</p>
 
-    <!-- ССЫЛКИ -->
-    <a class="button" href="https://instagram.com/qadamkaz" target="_blank">
-      Instagram @qadamkaz
-    </a>
+    <a class="button" href="https://instagram.com/qadamkaz" target="_blank">Instagram @qadamkaz</a>
+    <a class="button" href="https://wa.me/77477772670" target="_blank">WhatsApp +7 777 880 3100</a>
+    <a class="button" href="mailto:qadam.connect@gmail.com" target="_blank">Email qadam.connect@gmail.com</a>
 
-    <a class="button" href="https://wa.me/77477772670" target="_blank">
-      WhatsApp +7 777 880 3100
-    </a>
-<a class="button" 
-   href="https://mail.google.com/mail/?view=cm&to=qadam.connect@gmail.com" 
-   target="_blank">
-  Email qadam.connect@gmail.com
-</a>
     <div class="divider"></div>
 
-    <!-- ИВЕНТ -->
     <div class="event">
-      <h2>QADAM Film Fest</h2>
-      <p>Время сиять на QADAM Film Fest!</p>
+        <h2 style="font-size:6vw; margin-bottom:10px;">QADAM Film Fest</h2>
+        <p style="font-size:4vw;">Время сиять на QADAM Film Fest!</p>
     </div>
 
-    <!-- РЕГИСТРАЦИЯ -->
-    <a class="button big" href="https://forms.gle/aAxqKjm54usiRddx8" target="_blank">
-	Регистрация на QADAM Film Fest
-</a>
+    <a class="button big" href="https://forms.gle/aAxqKjm54usiRddx8" target="_blank">Регистрация на QADAM Film Fest</a>
+    <a class="button" href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MTcxNDc4MzA2MzM5MTIy?igsh=cmdhdWl" target="_blank">Положение QADAM Film Fest</a>
 
-    <!-- ПОЛОЖЕНИЕ -->
-   <a class="button" href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MTcxNDc4MzA2MzM5MTIy?igsh=cmdhdWl5dzA1d3R2" target="_blank">
-  Положение QADAM Film Fest
-</a>
-
-  </div>
-
+</div>
 </body>
 </html>
